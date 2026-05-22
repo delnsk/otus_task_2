@@ -1,0 +1,6 @@
+# Build / unpack temp
+docs/_template_unpacked/
+
+# Python
+__pycache__/
+*.py[cod]
